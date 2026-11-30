@@ -145,13 +145,13 @@ Configure the application's launch URL and Keycloak redirect URI to match your l
 ## Screenshots
 
 ### Student Dashboard
-![Student Dashboard](screenshots/student-dashboard.jpeg)
+![Student Dashboard](student-dashboard.png.jpeg)
 
 ### Teacher Dashboard
-![Teacher Dashboard](screenshots/teacher-dashboard.jpeg)
+![Teacher Dashboard](teacher-dashboard.png.jpeg)
 
 ### Admin Dashboard
-![Admin Dashboard](screenshots/admin-dashboard.jpeg)
+![Admin Dashboard](admin-dashboard.png.jpeg)
 
 ## Author
 
