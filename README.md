@@ -142,6 +142,16 @@ Configure the application's launch URL and Keycloak redirect URI to match your l
 ## Project Status
 
 **Completed:** Centralized authentication and role-based access control have been implemented and tested for Student, Teacher and Admin accounts.
+## Screenshots
+
+### Student Dashboard
+![Student Dashboard](screenshots/student-dashboard.jpeg)
+
+### Teacher Dashboard
+![Teacher Dashboard](screenshots/teacher-dashboard.jpeg)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.jpeg)
 
 ## Author
 
